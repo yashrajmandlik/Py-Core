@@ -10,7 +10,7 @@ def main():
             return
     
     for i in range(Size):
-        no = str(input())           ##type-casted
+        no = str(input())           
         Data.append(no)
         
     FData = list(filter(Greater, Data))
